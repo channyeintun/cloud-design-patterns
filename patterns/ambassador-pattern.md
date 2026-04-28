@@ -34,7 +34,7 @@ Cloud ပေါ်မှာ system တွေ တည်ဆောက်တဲ့�
 ### ဘယ်အချိန်မှာ မသုံးသင့်ဘူးလဲ?
 
 *   Network latency က အရမ်းအရေးကြီးတဲ့ application မျိုးတွေမှာ (Proxy ကြောင့် တက်လာမယ့် latency ကို လက်မခံနိုင်တဲ့အခါ)။
-*   Application က language တစ်ခုတည်းနဲ့ပဲ ရေးထားတာမျိုးဆိုရင် client library တစ်ခုအနေနဲ့ ဝေမျှသုံးတာက ပိုကောင်းနိုင်ပါတယ်။
+*   Application က language တစ်ခုတည်းနဲ့ပဲ ရေးထားတာမျိုးဆိုရင် client library တစ်ခုအနေနဲ့ package ထုတ်ပေးထားလိုက်တာက ပိုကောင်းပါတယ်။
 *   Connectivity features တွေက application code နဲ့ အရမ်းနက်နက်ရှိုင်းရှိုင်း ချိတ်ဆက်နေရမယ်ဆိုရင်တော့ ဒီ pattern က အဆင်မပြေနိုင်ပါဘူး။
 
 ### Workload Design
